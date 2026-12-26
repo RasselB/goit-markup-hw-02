@@ -1,1 +1,45 @@
+.logo {
+  font-family: Raleway;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  letter-spacing: 3%;
+  text-transform: uppercase;
+}
 
+.logo-accent {
+  color: #4d5ae5;
+}
+
+.main-nav {
+  font-weight: 500;
+  font-style: Medium;
+  letter-spacing: 2%;
+}
+
+.nav-list {
+  font-weight: 500;
+}
+
+.nav-list-item {
+  color: #2e2f42;
+}
+
+.nav-list-link:hover,
+.nav-list-link:focus {
+  color: #404bbf;
+}
+
+.contact-info {
+}
+
+.contact-list {
+}
+
+.contact-list-item {
+}
+
+.contact-list-link:hover,
+.contact-list-link:focus {
+  color: #404bbf;
+}

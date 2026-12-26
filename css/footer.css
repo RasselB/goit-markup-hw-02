@@ -1,0 +1,17 @@
+#footer {
+  background: #2e2f42;
+}
+
+.footer-logo {
+  font-family: Raleway;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  letter-spacing: 3%;
+  text-transform: uppercase;
+  color: #f4f4fd;
+}
+
+.footer-text {
+  color: #f4f4fd;
+}

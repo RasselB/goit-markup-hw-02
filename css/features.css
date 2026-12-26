@@ -1,0 +1,30 @@
+#features {
+  background: #ffffff;
+}
+
+.features-title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 1.11;
+}
+.features-list {
+}
+
+.features-list-item {
+}
+
+.features-list-title {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #2e2f42;
+}
+
+.features-list-text {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 1.5;
+}

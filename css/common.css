@@ -1,0 +1,41 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 2%;
+  color: #434455;
+  background-color: #fff;
+}
+
+.logo-accent {
+  color: #4d5ae5;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  font-style: Regular;
+}
+
+button:hover,
+button:focus {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  border: 1px solid #9747ff;
+  background: #404bbf;
+}
+
+address {
+  font-style: normal;
+}
+
+p {
+  font-style: normal;
+}

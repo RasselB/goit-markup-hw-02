@@ -1,0 +1,20 @@
+#hero {
+  background: #2e2f42;
+}
+.hero-title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 56px;
+  line-height: 1.07;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-button {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  background: #4d5ae5;
+}

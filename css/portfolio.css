@@ -1,0 +1,49 @@
+#portfolio {
+}
+
+.portfolio-title {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 1.11;
+  text-align: center;
+}
+
+.portfolio-list {
+  width: 1128;
+  height: 888;
+  angle: 0 deg;
+  opacity: 1;
+  gap: 24px;
+}
+
+.portfolio-list-item {
+  width: 360;
+  height: 420;
+  min-width: 288px;
+  max-width: 360px;
+  min-height: 360px;
+  max-height: 420px;
+  angle: 0 deg;
+  opacity: 1;
+}
+
+.portfolio-list-image {
+  width: 360;
+  height: 300;
+  min-width: 288px;
+  max-width: 360px;
+  min-height: 240px;
+  max-height: 300px;
+  angle: 0 deg;
+  opacity: 1;
+}
+
+.portfolio-list-title {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+}
+
+.portfolio-list-text {
+}
